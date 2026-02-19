@@ -6,8 +6,8 @@ icon: polytoria/Enum
 
 # TextVerticalAlign
 
-| Name                       |
-| -------------------------- |
-| `TextVerticalAlign.Top`    |
-| `TextVerticalAlign.Middle` |
-| `TextVerticalAlign.Bottom` |
+| Name                       | Value |
+| -------------------------- | ----- |
+| `TextVerticalAlign.Top`    | 0     |
+| `TextVerticalAlign.Middle` | 1     |
+| `TextVerticalAlign.Bottom` | 2     |

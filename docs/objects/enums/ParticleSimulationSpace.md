@@ -4,7 +4,7 @@ description: ParticleSimulationSpace is an Enum.
 icon: polytoria/Enum
 ---
 
-| Name    |
-| ------- |
-| `Local` |
-| `World` |
+| Name    | Value |
+| ------- | ----- |
+| `Local` | 0     |
+| `World` | 1     |
