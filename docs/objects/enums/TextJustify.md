@@ -6,10 +6,10 @@ icon: polytoria/Enum
 
 # TextJustify
 
-| Name                  |
-| --------------------- |
-| `TextJustify.Left`    |
-| `TextJustify.Center`  |
-| `TextJustify.Right`   |
-| `TextJustify.Justify` |
-| `TextJustify.Flush`   |
+| Name                  | Value |
+| --------------------- | ----- |
+| `TextJustify.Left`    | 0     |
+| `TextJustify.Center`  | 1     |
+| `TextJustify.Right`   | 2     |
+| `TextJustify.Justify` | 3     |
+| `TextJustify.Flush`   | 4     |

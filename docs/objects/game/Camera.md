@@ -19,6 +19,16 @@ weight: 4
 
 ## Properties
 
+### FollowTarget:DynamicInstance { property }
+
+Determines the position of the camera when the camera is in `FollowTarget` mode.
+
+**Example**
+
+```lua
+Camera.FollowTarget = game["Environment"]["Brick"]
+```
+
 ### Distance:float { property }
 
 Determines the distance between the camera and the player when the camera is in `FollowPlayer` mode.
@@ -41,7 +51,7 @@ Camera.FOV = 90
 
 ### FastFlySpeed:float { property }
 
-Determines the camera speed when the camera is in `FreeCam` mode while holding shift.
+Determines the camera speed when the camera is in `Free` mode while holding shift.
 
 **Example**
 
@@ -51,7 +61,7 @@ Camera.FastFlySpeed = 100
 
 ### FlySpeed:float { property }
 
-Determines the camera speed when the camera is in `FreeCam` mode.
+Determines the camera speed when the camera is in `Free` mode.
 
 **Example**
 
@@ -71,7 +81,7 @@ Camera.FollowLerp = true
 
 ### FreeLookSensitivity:float { property }
 
-Determines the mouse sensitivity while in `FreeCam` mode.
+Determines the mouse sensitivity while in `Free` mode.
 
 **Example**
 
@@ -133,7 +143,7 @@ Camera.MinDistance = 5
 
 ### Mode:CameraMode { property }
 
-Determines or returns the camera's current mode `(Scripted, FollowPlayer, Freecam)`.
+Determines or returns the camera's current mode `(Scripted, FollowPlayer, FollowTarget, Free)`.
 
 **Example**
 
