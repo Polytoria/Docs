@@ -11,7 +11,7 @@ weight: 5
 
 {{ notnewable() }}
 
-:polytoria-Player: Player is the class of the player and it's character controlled by it's player.
+:polytoria-Player: Player is the class of the player and its character controlled by its player.
 
 {{ inherits("DynamicInstance") }}
 
