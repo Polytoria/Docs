@@ -84,6 +84,15 @@ Specifies whether the part casts its shadow on other parts.
 
 Specifies the color of a part.
 
+**Example**
+
+```lua
+--You can do this
+game["Environment"]["Brick"].Color = Color.New(200/255, 100/255, 0/255, 255/255)
+--Or this (1 = 255)
+game["Environment"]["Brick"].Color = Color.New(1, 1, 0.5, 0.75)
+```
+
 ### Drag:float { property }
 
 Determines Drag (air resistance) of this part.
