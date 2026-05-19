@@ -42,6 +42,10 @@ body {
 .navbar {
 	--bs-navbar-brand-color: #fff !important;
 	--bs-navbar-brand-hover-color: #fff !important;
+	border: 3px solid #292f31;
+    background: #212325;
+    border-radius: 5px;
+    margin: 10px;
 }
 
 nav .navbar-brand {
