@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="index, follow" />
+		<meta name="author" content="Polytoria" />
+		<meta name="description" content="Learn how to kickstart your ideas to reality with Polytoria's Scripting API." />
+		<link rel="canonical" href="https://docs.polytoria.com" />
+		<link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://docs.polytoria.com" />
+		<meta property="og:title" content="Polytoria Scripting API — Kickstart Your Ideas to Reality" />
+		<meta property="og:description" content="Learn how to kickstart your ideas to reality with Polytoria's Scripting API. Easy for beginners, welcoming for advanced developers." />
+		<meta property="og:image" content="images/popup-background.png" />
+
+		<!-- Twitter Card -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Polytoria Scripting API — Kickstart Your Ideas to Reality" />
+		<meta name="twitter:description" content="Learn how to kickstart your ideas to reality with Polytoria's Scripting API." />
+		<meta name="twitter:image" content="images/popup-background.png" />
+
+		<title>Polytoria Scripting Docs</title>
+
+		<link rel="stylesheet" href="style.css" type="text/css" />
+		<link rel="stylesheet" href="/assets/extra.css" type="text/css" />
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+			crossorigin="anonymous"
+		/>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css">
+
+		<meta name="theme-color" content="#2094f3" />
+	</head>
+	<body>
+
+		<!-- ICONS BACKGROUND (decorative, hidden from assistive tech) -->
+		<div class="hero-icons-bg" role="presentation" aria-hidden="true"></div>
+
+		<div class="banner">
+			<p style="display:inline;">2.0 is here! Learn more <a href="/whats-next.html" style="color: #007bff !important; text-decoration: underline !important;">here</a>.</p>
+		</div>
+
+		<!-- NAVBAR -->
+		<nav class="navbar navbar-expand-lg w-75 mx-auto" aria-label="Main navigation">
+			<div class="container-fluid">
+				<a class="navbar-brand" href="/" aria-label="Polytoria Docs home">
+					<img
+						src="images/polytoria-white.svg"
+						alt="Polytoria"
+						width="20"
+						height="24"
+						style="vertical-align: top; margin-top: 1px"
+					/>
+					/docs
+				</a>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#navbarContent"
+					aria-controls="navbarContent"
+					aria-expanded="false"
+					aria-label="Toggle navigation"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarContent">
+					<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+						<li class="nav-item">
+							<a class="nav-link" href="objects/game/Game/">API</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="tutorials/basic-scripting/about-scripting">Tutorials</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="tutorials/getting-started/introduction">Demos</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="contributors">Contributors</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<div class="spacer-lg"></div>
+
+		<div class="text-center w-100">
+			<!-- TITLE -->
+			<h1 class="main-title">
+				Reimagine your ideas with <br />To <span class="accent-blue">Polytoria 2.0</span>
+			</h1>
+			<p>Polytoria's legacy client and creator have been rewritten from the ground up in a new game engine.<br />Learn what that means for you.</p>
+
+			<!-- POP-UP CREATOR IMAGE (decorative) -->
+			<div class="hero-popup-image" role="presentation" aria-hidden="true"></div>
+
+			<div class="spacer-sm"></div>
+
+			<!-- 2.0 HIGHLIGHTS -->
+			<h2 class="mb-2">2.0 Highlights</h2>
+			<p class="text-muted mb-4">Everything new in <span class="accent-red">Polytoria 2.0</span></p>
+
+			<div class="row w-75 mx-auto text-start g-3 mb-2 text-center">
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-wrench m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Complete Overhaul</h3>
+						<p class="text-muted">Client and creator rewritten from the ground up with Godot Engine.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-log-in-circle m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Seamless Joining</h3>
+						<p class="text-muted">No more disconnections when attempting to join a place.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-purchase-tag-alt m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Tagging System</h3>
+						<p class="text-muted">Organize your objects into multiple groups by tagging.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-command m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Shortcuts Everywhere</h3>
+						<p class="text-muted">There's a shortcut for almost everything.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-layout m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">More UI Layout Elements</h3>
+						<p class="text-muted">Need more advanced layouts? 2.0 has flow views, grid views, and scroll views for you to use.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-font m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Font Variants</h3>
+						<p class="text-muted">Choose how bold or light you want your fonts to be.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-palette m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Gradient Texture Generator</h3>
+						<p class="text-muted">Create quick gradient images for use in UI, Image3Ds, and anywhere that accepts a texture.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-bar-chart-alt-2 m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Stats &amp; Teams</h3>
+						<p class="text-muted">Integrate stats and teams with the built-in leaderboard.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-camera m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">New Capture API</h3>
+						<p class="text-muted">Capture moments via scripts with the new Capture API.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-joystick m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">New Input Management API</h3>
+						<p class="text-muted">Easily bind and listen to inputs from the in-creator user interface.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-code-alt m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Powered by Luau</h3>
+						<p class="text-muted">A fast, gradually typed language with type support out of the box.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-code-block m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Built-in Script Editor</h3>
+						<p class="text-muted">Type right alongside your project, comes with a bonus of Luau LSP allowing you to get autocompletion as you type.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-folder-open m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">File-based Workflow</h3>
+						<p class="text-muted">Organize models and places into files. Compatible with version control.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-happy-beaming m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">Emote Wheel</h3>
+						<p class="text-muted">Quickly choose an emote with the new emote wheel.</p>
+					</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="card h-100">
+					<div class="card-body">
+						<i class='bx bx-rocket m-3' style="font-size:32px;"></i>
+						<h3 style="font-size: 18px">And Much More</h3>
+						<p class="text-muted">Countless other improvements and new features await in Polytoria 2.0.</p>
+					</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="spacer-sm"></div>
+
+			<!-- DEVELOPER RESOURCES -->
+			<h2>Resources</h2>
+			<p class="text-muted">Interested in keeping up with 2.0? Check out the latest progress report on our blog.</p>
+			<div class="row mb-5">
+				<div class="col-md-2"></div>
+				<div class="col">
+					<a href="https://blog.polytoria.com/polytoria-2-0-progress-report-1/" target="_blank" class="text-decoration-none text-reset" aria-label="Read the latest progress report.">
+						<div class="card h-100 resource-link" style="border: 1px solid gray">
+							<div class="card-body">
+								<img src="images/icons/book.svg" class="img-fluid mt-3 mb-3" alt="" aria-hidden="true" width="48" height="48" loading="lazy" />
+								<h3 class="text-truncate" style="font-size: 20px">Progress Report #1</h3>
+							</div>
+						</div>
+					</a>
+				</div>
+				<div class="col">
+					<a href="https://blog.polytoria.com/polytoria-goes-open-source/" target="_blank" class="text-decoration-none text-reset" aria-label="Read the open-source announcement.">
+						<div class="card h-100 resource-link" style="border: 1px solid gray">
+							<div class="card-body">
+								<img src="images/icons/glasses.svg" class="img-fluid mt-3 mb-3" alt="" aria-hidden="true" width="48" height="48" loading="lazy" />
+								<h3 style="font-size: 20px">2.0 goes open source!</h3>
+							</div>
+						</div>
+					</a>
+				</div>
+				<div class="col-md-2"></div>
+			</div>
+
+			<div class="spacer-md"></div>
+
+			<!-- START YOUR JOURNEY -->
+			<div class="journey-section row w-100">
+				<div class="journey-bg" role="presentation" aria-hidden="true"></div>
+				<div class="col journey-content">
+					<h2 class="fw-bold start-journey-text" style="text-align: left">Start your journey today.</h2>
+				</div>
+				<div class="col-md-3 journey-content">
+					<a href="objects/game/Game" class="btn btn-light" aria-label="Get started with Polytoria">
+						<i class="bx bxs-star" aria-hidden="true"></i> Get Started!
+					</a>
+				</div>
+			</div>
+
+			<!-- FOOTER -->
+			<footer class="row text-muted site-footer" aria-label="Site footer">
+				<div class="col" style="text-align: left">Polytoria &copy; 2019-2025</div>
+				<div class="col-md-3">
+					<img src="images/polytoria-gray.svg" alt="Polytoria" width="20" height="24" loading="lazy" />
+				</div>
+			</footer>
+
+		</div>
+
+		<script
+			src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+			integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+			crossorigin="anonymous"
+		></script>
+	</body>
+</html>
